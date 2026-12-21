@@ -17,6 +17,7 @@
 - [CI/CD та автоматизація](#cicd-та-автоматизація)
 - [Наглядність і вартість](#наглядність-і-вартість)
 - [Інші awesome-списки](#інші-awesome-списки)
+- [Вибір моделі під задачу](#вибір-моделі-під-задачу)
 - [Рекомендований стартовий стек](#рекомендований-стартовий-стек)
 
 ## Старт: офіційне
@@ -120,13 +121,21 @@
 - [rohitg00/awesome-claude-code-toolkit](https://github.com/rohitg00/awesome-claude-code-toolkit): агенти, skills, команди, плагіни
 - [ccplugins/awesome-claude-code-plugins](https://github.com/ccplugins/awesome-claude-code-plugins): команди, субагенти, MCP, hooks
 
+## Вибір моделі під задачу
+
+Щоб не платити за оверкіл: Haiku для розвідки й механічної роботи, Sonnet для
+основної розробки, Opus для архітектури, складного дебагу й security, Fable
+лише коли Opus не вистачає. Планування сильною моделлю, виконання слабшою
+(`opusplan`). Повна таблиця рішень і приклади налаштування субагентів:
+[MODEL-SELECTION.md](MODEL-SELECTION.md).
+
 ## Рекомендований стартовий стек
 
 **Для CTO** (стандарти команди, безпека, вартість):
 1. Базовий `CLAUDE.md` за [claude-md-templates](https://github.com/abhishekray07/claude-md-templates) і конфіг [Trail of Bits](https://github.com/trailofbits/claude-code-config)
 2. Процес: [spec-kit](https://github.com/github/spec-kit) + [superpowers](https://github.com/obra/superpowers)
 3. Гейти якості: [claude-code-action](https://github.com/anthropics/claude-code-action) + [security-review](https://github.com/anthropics/claude-code-security-review)
-4. Контроль витрат: [ccusage](https://github.com/ccusage/ccusage)
+4. Контроль витрат: [ccusage](https://github.com/ccusage/ccusage) та [вибір моделі під задачу](MODEL-SELECTION.md)
 
 **Для full-stack веб**:
 1. [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) та [supabase/agent-skills](https://github.com/supabase/agent-skills)
