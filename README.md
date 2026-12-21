@@ -127,7 +127,7 @@
 основної розробки, Opus для архітектури, складного дебагу й security, Fable
 лише коли Opus не вистачає. Планування сильною моделлю, виконання слабшою
 (`opusplan`). Повна таблиця рішень і приклади налаштування субагентів:
-[MODEL-SELECTION.md](MODEL-SELECTION.md).
+[MODEL-SELECTION.md](MODEL-SELECTION.md). Готові субагенти з правильним `model:` лежать у [.claude/agents](.claude/agents).
 
 ## Рекомендований стартовий стек
 

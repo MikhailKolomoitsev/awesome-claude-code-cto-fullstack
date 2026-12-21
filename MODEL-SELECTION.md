@@ -71,3 +71,5 @@ model: haiku
 - Субагенти `test-writer`, `ui-builder`, `api-builder`: Sonnet
 - Субагенти `architect`, `security-reviewer`, `migration-planner`: Opus
 - Основна сесія за замовчуванням: Sonnet, для великих змін `opusplan`
+
+Готові файли цього розкладу лежать у [.claude/agents](.claude/agents). Скопіюйте їх у `.claude/agents/` свого проєкту (або в `~/.claude/agents/` для всіх проєктів) і підправте під свій стек.
